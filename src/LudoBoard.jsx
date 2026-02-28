@@ -7,7 +7,7 @@ export default function LudoBoard(){
 
     console.log(`moves.blue = ${moves.blue}`);
     setMoves((prevMoves) => {
-      return {...moves , blue :moves.blue += 1 }
+      return {...moves , blue : moves.blue += 1 }
     });
     }
 
@@ -15,7 +15,7 @@ export default function LudoBoard(){
 
     console.log(`moves.Yellow = ${moves.yellow}`);
     setMoves((prevMoves) => {
-      return {...moves , blue :moves.yellow += 1 }
+      return {...moves , yellow : moves.yellow += 1 }
     });
     }
 
@@ -23,7 +23,7 @@ export default function LudoBoard(){
 
     console.log(`moves.Green= ${moves.green}`);
     setMoves((prevMoves) => {
-      return {...moves , blue :moves.green += 1 }
+      return {...moves , green : moves.green += 1 }
     });
     }
 
@@ -31,7 +31,7 @@ export default function LudoBoard(){
 
     console.log(`moves.red = ${moves.red}`);
     setMoves((prevMoves) => {
-      return {...moves , blue :moves.red += 1 }
+      return {...moves , red : moves.red += 1 }
     });
     }
     return(
